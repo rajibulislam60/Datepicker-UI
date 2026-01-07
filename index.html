@@ -3,31 +3,32 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
     <link
       rel="stylesheet"
       href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
     />
     <title>Datepicker UI</title>
   </head>
-  <body>
+  <body id="container">
     <div>
-      <div>
-        <input type="text" placeholder="dd / mm / yyyy" />
-        <div>
+      <div class="date-picker">
+        <div class="input-box">
+          <input type="text" placeholder="dd / mm / yyyy" />
           <button><i class="fa-solid fa-calendar-days"></i></button>
         </div>
       </div>
-      <section>
-        <div>
+      <section class="calendar">
+        <div class="calendar-header">
           <span><i class="fa-solid fa-caret-left"></i></span>
           <strong>December 2026</strong>
           <span><i class="fa-solid fa-caret-right"></i></span>
         </div>
-        <div>
+        <div class="calendar-days">
           <span>S</span><span>M</span><span>T</span><span>W</span><span>T</span
           ><span>F</span><span>S</span>
         </div>
-        <div>
+        <div class="calendar-dates">
           <span></span><span></span><span></span> <span>1</span><span>2</span
           ><span>3</span> <span>4</span><span>5</span><span>6</span
           ><span>7</span><span>8</span><span>9</span><span>10</span>
